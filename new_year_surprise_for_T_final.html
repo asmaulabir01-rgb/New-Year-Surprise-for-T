@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little New Year Surprise for T</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;overflow-x:hidden;display:grid;place-items:center;padding:22px;background:linear-gradient(135deg,#ffe0ec,#ffe9c9 48%,#e2dcff);font-family:Georgia,'Times New Roman',serif;color:#61415f}
+body:before,body:after{content:"";position:fixed;width:260px;height:260px;border-radius:50%;filter:blur(3px);opacity:.55;z-index:-1;animation:float 10s ease-in-out infinite alternate}
+body:before{background:#ff9bc4;top:-90px;left:-75px}body:after{background:#a5e9dc;bottom:-100px;right:-75px;animation-delay:-4s}
+@keyframes float{to{transform:translate(45px,35px) scale(1.13)}}
+.card{width:min(690px,100%);padding:34px 25px 26px;text-align:center;position:relative;overflow:hidden;border:2px solid #fff;background:#ffffffc9;backdrop-filter:blur(12px);border-radius:32px;box-shadow:0 25px 75px #98638b35}
+.tag{font:800 11px Arial,sans-serif;letter-spacing:3px;color:#bd6b9b;text-transform:uppercase}
+h1{font-size:clamp(34px,7vw,54px);line-height:1.08;color:#e65d9a;margin:12px 0 8px;text-shadow:2px 3px #ffe0eb}
+.sub{font:15px Arial,sans-serif;color:#98708f;margin-bottom:4px}
+.giftArea{height:220px;display:grid;place-items:center}
+.gift{width:150px;height:120px;position:relative;cursor:pointer;animation:bob 2s ease-in-out infinite;filter:drop-shadow(0 12px 10px #b86a9a40)}
+@keyframes bob{50%{transform:translateY(-10px) rotate(2deg)}}
+.base{position:absolute;bottom:0;left:8px;width:134px;height:83px;border-radius:10px 10px 15px 15px;background:linear-gradient(135deg,#ff75ad,#ff4f90);border:3px solid white}
+.base:after{content:"";position:absolute;left:55px;width:20px;height:100%;background:#ffe27a}
+.lid{position:absolute;z-index:2;left:0;top:25px;width:150px;height:29px;border:3px solid white;border-radius:9px;background:linear-gradient(120deg,#ffb16c,#ff8c7b);transform-origin:15% 90%;transition:transform .8s,top .8s}
+.lid:after{content:"";position:absolute;left:61px;width:20px;height:100%;background:#ffe27a}
+.bow{position:absolute;z-index:3;left:52px;top:0;width:48px;height:30px}
+.bow:before,.bow:after{content:"";position:absolute;width:25px;height:19px;border:7px solid #ffe27a;border-radius:70% 70% 15% 70%;transform:rotate(25deg)}
+.bow:after{left:20px;transform:scaleX(-1) rotate(25deg)}
+.gift.open{animation:none}.gift.open .lid{top:-27px;transform:rotate(-30deg) translate(-12px,-8px)}
+.hint{font:13px Arial,sans-serif;color:#a16f98;animation:pulse 1.5s infinite}@keyframes pulse{50%{opacity:.45}}
+.letter{display:none;text-align:left;background:#fff9fc;border:1px dashed #f0a0c4;border-radius:22px;padding:23px;margin:12px auto 0;line-height:1.85;font-size:16px;animation:show .8s ease}
+.letter.show{display:block}@keyframes show{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.letter h2{text-align:center;color:#e45c98;margin:0 0 15px;font-size:25px}.letter p{margin:11px 0}.sign{text-align:right;color:#d65c96;font-weight:bold}
+button{border:0;border-radius:30px;padding:13px 24px;margin-top:17px;background:linear-gradient(100deg,#f66ba6,#ff9d79);color:white;font-weight:bold;font-size:14px;cursor:pointer;box-shadow:0 8px 20px #e47ba64a}
+.flower{position:absolute;font-size:25px;animation:spin 9s linear infinite}.a{top:25px;left:22px}.b{bottom:25px;right:22px;animation-direction:reverse}.c{top:100px;right:25px;font-size:20px}@keyframes spin{to{transform:rotate(360deg)}}
+.floaty{position:fixed;top:-30px;pointer-events:none;z-index:5;animation:fall linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:0}}
+.foot{font:11px Arial,sans-serif;color:#a17d9b;margin-top:19px}
+@media(max-width:480px){.card{padding:30px 16px 23px}.letter{padding:18px;font-size:15px}.giftArea{height:200px}}
+</style>
+</head>
+<body>
+<main class="card">
+ <div class="flower a">🌼</div><div class="flower b">🌸</div><div class="flower c">✨</div>
+ <div class="tag">A tiny surprise, made just for you</div>
+ <h1>Happy New Year, T! 🥹❤️</h1>
+ <div class="sub">A little gift to start the year with a smile ✨</div>
+ <div class="giftArea"><div class="gift" id="gift" role="button" tabindex="0" aria-label="Open your gift" onclick="openGift()"><div class="bow"></div><div class="lid"></div><div class="base"></div></div></div>
+ <div class="hint" id="hint">🎀 Tap the gift to open your surprise 🎀</div>
+ <section class="letter" id="letter">
+  <h2>To my favourite person ✨</h2>
+  <p><b>Happy New Year, T! ✨🎀</b></p>
+  <p><b>Undoubtedly, my favourite person! 🦋✨</b></p>
+  <p>Thanks for making my year so beautiful. 🌷 Etogula ups and downs, eto jhogra, maan-obhiman, eto kichur poreo je tumi ekhono amar sathe acho, eta bhablei mon ta kemon jeno bhalo hoye jay. 🤍😌</p>
+  <p>I'm genuinely so glad that you came into my life. 💗 Tumi amar life-e eshe onek kichu shundor kore diyecho, hoyto tumi nijeo bujhba na kottota. Tomar sathe kotha na bolle din ta kemon jeno incomplete lage. Mone hoy kichu ekta missing, kichu ekta nei. 🫠💕</p>
+  <p>You are amazing, and I'm genuinely grateful to have you in my life. 🫶🏻 Ami chai ei notun bochoreo tumi evabei amar sathe theko, evabei hasho, bhalo theko, ar tomar ei beautiful self-ta niye shobshomoy emoni theko. 🌸</p>
+  <p>I hope this year brings you endless happiness, countless reasons to smile, and everything your heart wishes for. You deserve all the beautiful things life has to offer. 🌻💫</p>
+  <p>Cholo, amader golpo ta aro shundor kore tuli, aro onek memories banai! 🥹❤️✨</p>
+  <div class="sign">With lots of wishes &amp; care 💗</div>
+ </section>
+ <button id="again" style="display:none" onclick="celebrate()">More confetti! 🎉</button>
+ <div class="foot">A little New Year magic • 2027 🌷</div>
+</main>
+<script>
+const bits=["🌸","🌼","💗","✨","🦋","🎀","🌷","⭐","💫"];
+function burst(n=55){for(let i=0;i<n;i++){let x=document.createElement("span");x.className="floaty";x.textContent=bits[Math.floor(Math.random()*bits.length)];x.style.left=Math.random()*100+"vw";x.style.fontSize=(15+Math.random()*18)+"px";x.style.animationDuration=(3.8+Math.random()*4.5)+"s";x.style.animationDelay=(Math.random()*.8)+"s";document.body.appendChild(x);setTimeout(()=>x.remove(),9000)}}
+function openGift(){document.getElementById("gift").classList.add("open");document.getElementById("letter").classList.add("show");document.getElementById("hint").style.display="none";document.getElementById("again").style.display="inline-block";burst(75)}
+function celebrate(){burst(65)}
+document.getElementById("gift").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openGift()}});
+setInterval(()=>{let x=document.createElement("span");x.className="floaty";x.textContent=bits[Math.floor(Math.random()*bits.length)];x.style.left=Math.random()*100+"vw";x.style.fontSize=(13+Math.random()*13)+"px";x.style.animationDuration=(8+Math.random()*5)+"s";document.body.appendChild(x);setTimeout(()=>x.remove(),14000)},1000);
+</script>
+</body>
+</html>
